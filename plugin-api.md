@@ -10,6 +10,7 @@
 ***
 
 `ServiceManager`服务管理类<br/>
-获取服务：`CounterService commandCounter = ServiceManager.getService(CounterService.class);`
+获取appliaction服务：`CounterService commandCounter = ServiceManager.getService(CounterService.class);`
+获取project服务：`MyProjectService myProjectService = ServiceManager.getService(project, MyProjectService.class)`
 
 ***
