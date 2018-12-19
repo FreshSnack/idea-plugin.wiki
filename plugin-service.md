@@ -2,4 +2,12 @@
   * A service must have an implementation class which is used for service instantiation. A service may also have an interface class which is used to obtain the service instance and provides API of the service. The interface and implementation classes are specified in the plugin.xml file.<br/>
   * The IntelliJ Platform offers three types of services: application level services, project level services and module level services.<br/>
 
+1. application service: designed to declare an application level service.
+2. project service: designed to declare a project level service.
+3. module service: designed to declare a module level service.
+
+
+
+
+
 
