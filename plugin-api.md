@@ -9,3 +9,5 @@
 
 ***
 
+`ServiceManager`服务管理类<br/>
+获取服务：`CounterService commandCounter = ServiceManager.getService(CounterService.class);`
