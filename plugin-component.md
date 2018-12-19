@@ -46,3 +46,10 @@ public class MyProjectComponent implements ProjectComponent {
 }
 ```
 自动注入project和depProjectComponent实例<br/>
+
+***
+组件可通过实现PersistentStateComponent接口持久化至XML文件中, 可以通过注解@Storage和@State个性定制化XML文件
+```
+@State(name = "demo", storages = { @Storage(value = "demo.xml") })
+public class DepAppComponent implements ApplicationComponent, PersistentStateComponent {}
+```
