@@ -34,3 +34,15 @@ public class MyProjectComponent extends AbstractProjectComponent {
     }
 }
 ```
+也可实现ProjectComponent接口<br/>
+```
+public class MyProjectComponent implements ProjectComponent {
+    private Project myProject;
+
+    public MyProjectComponent(Project project, DepProjectComponent depProjectComponent) {
+        this.myProject = project;
+        System.out.println(depProjectComponent.getComponentName());
+    }
+}
+```
+自动注入project和depProjectComponent实例<br/>
