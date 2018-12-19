@@ -7,9 +7,12 @@
 3. module service: designed to declare a module level service.
 
 插件注册服务分为三种级别分别是应用级、项目级、模块级，它们对应的应用范围不同<br/>
-applicationService在应用级别为单一实例, 获取方式：`ServiceManager.getService(MyApplicationService.class);`<br/>
-projectService在每个项目级别为单一实例，获取方式：`ServiceManager.getService(myProject, MyProjectService.class);`<br/>
-moduleService在每个模块级别为单一实例，获取方式：`ModuleServiceManager.getService(module, MyModuleService.class);`<br/>
+applicationService在应用级别为单一实例<br/>
+获取方式：`ServiceManager.getService(MyApplicationService.class);`<br/>
+projectService在每个项目级别为单一实例<br/>
+获取方式：`ServiceManager.getService(myProject, MyProjectService.class);`<br/>
+moduleService在每个模块级别为单一实例<br/>
+获取方式：`ModuleServiceManager.getService(module, MyModuleService.class);`<br/>
 
 
 
