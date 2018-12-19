@@ -14,3 +14,23 @@
 </project-components>
 ```
 任意两个不同级别的组件不能有相同接口，"接口"和实现类可以指定同一个实现类<br/>
+
+***
+* 应用级组件之间若有依赖，则只需在构造函数中声明，然后通过application实例获取相应组件<br/>
+```
+public MyAppComponent(DepAppComponent depAppComponent) {
+        super();
+        this.depAppComponent = ApplicationManager.getApplication().getComponent(DepAppComponent.class);
+        System.out.println(this.depAppComponent.getComponentName());
+}
+```
+* 项目级组件若依赖应用级组件或者其他项目级组件则如上一样可在构造函数中声明，然后通过project实例获取相应组件<br/>
+若想获取到当前项目则可继承`AbstractProjectComponent`类，则IDE自动注入当前项目<br/>
+```
+public class MyProjectComponent extends AbstractProjectComponent {
+
+    protected MyProjectComponent(Project project) {
+        super(project);
+    }
+}
+```
