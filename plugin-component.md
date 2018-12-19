@@ -42,6 +42,7 @@ public class MyProjectComponent implements ProjectComponent {
     public MyProjectComponent(Project project, DepProjectComponent depProjectComponent) {
         this.myProject = project;
         System.out.println(depProjectComponent.getComponentName());
+        System.out.println(this.myProject.getComponent(DepProjectComponent.class).getComponentName());
     }
 }
 ```
