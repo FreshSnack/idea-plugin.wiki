@@ -1,1 +1,5 @@
-A service is a plugin component loaded on demand, when your plugin calls the getService method of the ServiceManager class.
+  * A service is a plugin component loaded on demand, when your plugin calls the getService method of the ServiceManager class.The IntelliJ Platform ensures that only one instance of a service is loaded even though the service is called several times.<br/>
+  * A service must have an implementation class which is used for service instantiation. A service may also have an interface class which is used to obtain the service instance and provides API of the service. The interface and implementation classes are specified in the plugin.xml file.<br/>
+  * The IntelliJ Platform offers three types of services: application level services, project level services and module level services.<br/>
+
+
