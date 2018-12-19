@@ -6,6 +6,9 @@
 2. project service: designed to declare a project level service.
 3. module service: designed to declare a module level service.
 
+插件注册服务分为三种级别分别是应用级、项目级、模块级，它们对应的应用范围不同，都是单例
+
+
 
 
 
