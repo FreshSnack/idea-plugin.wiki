@@ -1,4 +1,16 @@
 IDEA SDK提供扩展和扩展点的概念用于和其它插件或者IDE本身进行交互<br/>
+注册IDEA扩展点
+```xml
+<extensions defaultExtensionNs="com.intellij">
+    <!-- Add your extensions here -->
+    <applicationConfigurable groupId="tools" id="CodeMaker" instance="net.ruixin.plugin.config.ServerConfigurable" />
+    <applicationService serviceImplementation="net.ruixin.plugin.tool.PersistentManager"/>
+    <toolWindow id="CodeMaker" icon="/icons/browser.png" anchor="right" factoryClass="net.ruixin.plugin.factory.CodeMakerWindowFactory"/>
+    <projectWizard.projectCategory implementation="platform.category.MyProjectCategory"/>
+    <moduleBuilder builderClass="platform.initial.PlatformModuleBuilder" order="last"/>
+</extensions>
+
+```
 IDE自带扩展点
 ```xml
 <idea-plugin>
