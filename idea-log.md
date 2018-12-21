@@ -14,7 +14,7 @@ idea日志默认使用的是log4j框架<br/>
    <priority value="DEBUG"/>
 </category>
 ```
-则只输出包``com.amar.plugin````的debug信息<br/>
+则只输出包```com.amar.plugin```的debug信息<br/>
 查看idea.log则可通过ide=>Help menu=>Show log in Explore打开<br/>
 idea.log默认路径为```C:\Users\Administrator\.IntelliJIdea2018.1\system\log```<br/>
 参考[https://intellij-support.jetbrains.com/hc/en-us/articles/207241085-Locating-IDE-log-files](https://intellij-support.jetbrains.com/hc/en-us/articles/207241085-Locating-IDE-log-files)<br/>
