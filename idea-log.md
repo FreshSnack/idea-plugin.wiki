@@ -1,3 +1,4 @@
+idea日志默认使用的是log4j框架<br/>
 设置idea的日志输出级别```%IDEA_HOME%/bin/log.xml```<br/>
 ```xml
 <root>
